@@ -1,0 +1,7 @@
+data/
+.env
+*.zip
+*.xlsx
+__pycache__/
+.venv/
+*.inspect.ndjson

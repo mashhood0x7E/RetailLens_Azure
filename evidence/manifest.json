@@ -1,0 +1,10 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "download_source": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "raw_filename": "online_retail_II.xlsx",
+  "raw_bytes": 45622278,
+  "raw_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "csv_bytes": 117503834,
+  "raw_invoice_lines": 1067371,
+  "sheets": {"Year 2009-2010": 525461, "Year 2010-2011": 541910}
+}

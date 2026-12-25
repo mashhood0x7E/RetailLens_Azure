@@ -1,0 +1,26 @@
+{
+  "job_id": "540003540097745",
+  "run_id": "673573511495751",
+  "status": "Succeeded",
+  "batch_task_run": "970334999995362",
+  "stream_task_run": "733498879614581",
+  "compute": "Standard_D4s_v3 single node; DBR 15.4.53",
+  "cluster_terminated": true,
+  "quality": {
+    "raw_lines": 1067371,
+    "duplicates": 34335,
+    "sales_lines": 1003214,
+    "invoices": 39516,
+    "missing_customer_lines": 226637
+  },
+  "model": {
+    "test_customers": 2768.0,
+    "repeat_rate": 0.4895231213872832,
+    "accuracy": 0.661849710982659,
+    "roc_auc": 0.7288804798876016
+  },
+  "replay": {
+    "lines": 81726,
+    "days": 26
+  }
+}

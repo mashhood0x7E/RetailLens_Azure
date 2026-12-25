@@ -1,0 +1,17 @@
+{
+  "resource_group": "rg-retaillens-azure",
+  "region": "southeastasia",
+  "factory": "retaillens233807-adf",
+  "pipeline": "RetailLensBatch",
+  "run_id": "fb2c85c8-0068-11f2-acea-00155df9a093",
+  "status": "Succeeded",
+  "activity": "CopyHistoricalTransactions",
+  "source": "landing/transactions.csv",
+  "sink": "lake/bronze/transactions.csv",
+  "bytes": 117503834,
+  "files_read": 1,
+  "files_written": 1,
+  "used_data_integration_units": 4,
+  "copy_duration_seconds": 6,
+  "start_utc": "2026-12-25T13:42:18.3571624Z"
+}

@@ -1,0 +1,28 @@
+{
+  "databricks_workspace": {
+    "name": "retaillens233807-dbx",
+    "provisioning_state": "Succeeded",
+    "workspace_url": "https://adb-7405612312047964.4.azuredatabricks.net/",
+    "notebooks_executed": true,
+    "first_sign_in_required": false,
+    "notebooks_uploaded": true,
+    "job_id": "540003540097745",
+    "run_id": "673573511495751",
+    "run_status": "Succeeded"
+  },
+  "synapse_validation": {
+    "southeastasia": "SqlServerRegionDoesNotAllowProvisioning",
+    "uaenorth": "SqlServerRegionDoesNotAllowProvisioning",
+    "polandcentral": "SqlServerRegionDoesNotAllowProvisioning",
+    "malaysiawest": "UnsupportedRegion",
+    "austriaeast": "LocationNotAvailableForResourceType"
+  },
+  "synapse_workspace_created": false,
+  "adf_end_to_end_pipeline": {
+    "name": "RetailLensEndToEnd",
+    "published": true,
+    "status": "Failed at Databricks invocation; copy succeeded",
+    "run_id": "dfa20613-44f1-46c4-9492-ecf804895d0e",
+    "linked_service_error": "9512: Request does not meet the requirements of the workspace ingress network policy"
+  }
+}
