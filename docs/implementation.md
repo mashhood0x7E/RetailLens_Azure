@@ -92,3 +92,7 @@ ADF uses its scoped managed identity. ADLS public blob access is disabled. The s
 3. Azure Databricks Job activity, https://learn.microsoft.com/en-us/azure/data-factory/transform-data-databricks-job
 4. Apache Spark Structured Streaming, https://spark.apache.org/docs/latest/streaming/
 5. Azure Synapse SQL, https://learn.microsoft.com/en-us/azure/synapse-analytics/sql/overview-architecture
+# Live Azure interface evidence (26 December 2026)
+
+The [Azure resource group](screenshots/azure-resources.jpg) and [Cloud Shell resource inventory](screenshots/azure-cloud-shell.jpg) confirm the three provisioned services. The [Databricks task list](screenshots/databricks-tasks.jpg), [batch notebook run](screenshots/databricks-batch-notebook.jpg) and [streaming notebook run](screenshots/databricks-stream-notebook.jpg) show the successful executions and their code. These captures are also embedded in the repository README.
+

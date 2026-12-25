@@ -47,6 +47,40 @@ The streaming notebook replays historical transactions as files, exercising Spar
 - Databricks: retaillens233807-dbx
 - Synapse workspace target: retaillens233807-syn
 
+## Azure deployment screenshots
+
+### Azure Portal — provisioned resource group
+
+![Azure resource group showing Data Factory, Databricks and storage](docs/screenshots/azure-resources.jpg)
+
+### Azure Cloud Shell — resource verification
+
+![Azure CLI resource inventory from the live resource group](docs/screenshots/azure-cloud-shell.jpg)
+
+### Azure Data Factory — successful ingestion
+
+![ADF Monitor showing the completed ingestion pipeline](docs/screenshots/adf-monitor.jpg)
+
+### Azure Databricks — successful job graph
+
+![Databricks job graph showing batch and streaming tasks](docs/screenshots/databricks-run.jpg)
+
+### Databricks — task execution and compute status
+
+![Both Databricks notebook tasks succeeded and the cluster terminated](docs/screenshots/databricks-tasks.jpg)
+
+### Databricks — executed batch and streaming notebooks
+
+![Successful PySpark batch notebook execution](docs/screenshots/databricks-batch-notebook.jpg)
+
+![Successful Spark Structured Streaming notebook execution](docs/screenshots/databricks-stream-notebook.jpg)
+
+### Analytics dashboard — measured Gold results
+
+![Interactive dashboard generated from Azure Gold Parquet](docs/screenshots/dashboard.jpg)
+
+The screenshots show the actual deployed resources and the recorded pipeline executions. See [technical implementation](docs/implementation.md) for the architecture, code snippets and remaining deployment limitations.
+
 ## Reproduce and run
 
 Use Azure Cloud Shell Bash or a local Azure CLI with an authenticated subscription. Install the datafactory and databricks CLI extensions if necessary. The region must support all target resource types and have sufficient VM quota.
